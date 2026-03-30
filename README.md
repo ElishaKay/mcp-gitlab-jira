@@ -18,6 +18,10 @@ A Model Context Protocol (MCP) server for GitLab and Jira integration. This serv
 - **Tickets**: Get detailed information about a ticket, get comments, add comments, search for tickets using JQL, create new tickets, get available transitions, update tickets, and transition tickets to a new status.
 - **Project Management**: Get all projects, project details, components, and versions.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/hainanzhao-mcp-gitlab-jira).
+
 ## Setup
 
 ### Prerequisites
